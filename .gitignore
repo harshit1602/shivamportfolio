@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+.env*
+.vercel
+
+# Full-size photos and video. They carry GPS locations, so keep them private.
+/originals
+
+# Private working notes and the original CV file. The site serves public/Shivam-Mangal-CV.pdf.
+/PLAN.md
+/Shivam_Mangal_*_CV.pdf
+/.claude
